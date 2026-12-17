@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="no">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Julehilsen til Randi</title>
+
+<style>
+
+/* GRUNNINNSTILLINGER */
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+    background-color: #8C7B63;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family:
+        "Academy Engraved LET",
+        Palatino,
+        Georgia,
+        serif;
+    color: #000000;
+}
+
+/* HOVEDINNHOLD */
+
+.snow-wrapper {
+    width: 100%;
+    position: relative;
+}
+
+.main-table {
+    width: 100%;
+    border: 2px solid #000000;
+    border-collapse: collapse;
+    background-color: #8C7B63;
+}
+
+.main-table td {
+    padding: 0;
+}
+
+.banner {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.text-container {
+    padding: 15px 0 !important;
+    text-align: left;
+    background-color: #8C7B63;
+}
+
+.text-paragraph {
+    margin: 0 20px 18px;
+    padding: 0;
+    font-size: clamp(15px, 14px + 0.4vw, 20px);
+    line-height: 1.5;
+}
+
+.photo {
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+    margin: 5px 8px 5px 0;
+    vertical-align: top;
+}
+
+.photo-row {
+    margin: 0 20px 18px;
+}
+
+.music-container {
+    margin: 0 20px 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.music-container audio {
+    width: 180px;
+    max-width: 65%;
+}
+
+.music-label {
+    font-family: Palatino, Georgia, serif;
+    font-size: 12px;
+    color: #FBE6B6;
+}
+
+blockquote {
+    margin: 15px 20px;
+    padding-left: 15px;
+    border-left: 2px solid #6B5B48;
+}
+
+/* SNØKRYSTALLER */
+
+.snowflake {
+    position: fixed;
+    top: -40px;
+    color: white;
+    opacity: 0.75;
+    font-size: 22px;
+    pointer-events: none;
+    z-index: 9999;
+
+    animation-name: snowfall;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-duration: 12s;
+}
+
+/* FALLENDE SNØ */
+
+@keyframes snowfall {
+
+    0% {
+        transform:
+            translate3d(0, -30px, 0)
+            rotate(0deg);
+    }
+
+    25% {
+        transform:
+            translate3d(15px, 25vh, 0)
+            rotate(90deg);
+    }
+
+    50% {
+        transform:
+            translate3d(-10px, 55vh, 0)
+            rotate(180deg);
+    }
+
+    75% {
+        transform:
+            translate3d(20px, 85vh, 0)
+            rotate(270deg);
+    }
+
+    100% {
+        transform:
+            translate3d(0, 115vh, 0)
+            rotate(360deg);
+    }
+}
+
+/* FORDELING AV SNØKRYSTALLER */
+
+.snowflake:nth-of-type(1) {
+    left: 3%;
+    animation-delay: -2s;
+    animation-duration: 11s;
+}
+
+.snowflake:nth-of-type(2) {
+    left: 9%;
+    animation-delay: -7s;
+    animation-duration: 15s;
+}
+
+.snowflake:nth-of-type(3) {
+    left: 14%;
+    animation-delay: -4s;
+    animation-duration: 10s;
+}
+
+.snowflake:nth-of-type(4) {
+    left: 19%;
+    animation-delay: -9s;
+    animation-duration: 14s;
+}
+
+.snowflake:nth-of-type(5) {
+    left: 24%;
+    animation-delay: -3s;
+    animation-duration: 12s;
+}
+
+.snowflake:nth-of-type(6) {
+    left: 29%;
+    animation-delay: -11s;
+    animation-duration: 16s;
+}
+
+.snowflake:nth-of-type(7) {
+    left: 34%;
+    animation-delay: -6s;
+    animation-duration: 13s;
+}
+
+.snowflake:nth-of-type(8) {
+    left: 39%;
+    animation-delay: -1s;
+    animation-duration: 11s;
+}
+
+.snowflake:nth-of-type(9) {
+    left: 44%;
+    animation-delay: -8s;
+    animation-duration: 15s;
+}
+
+.snowflake:nth-of-type(10) {
+    left: 49%;
+    animation-delay: -5s;
+    animation-duration: 12s;
+}
+
+.snowflake:nth-of-type(11) {
+    left: 54%;
+    animation-delay: -10s;
+    animation-duration: 14s;
+}
+
+.snowflake:nth-of-type(12) {
+    left: 59%;
+    animation-delay: -3s;
+    animation-duration: 16s;
+}
+
+.snowflake:nth-of-type(13) {
+    left: 64%;
+    animation-delay: -12s;
+    animation-duration: 13s;
+}
+
+.snowflake:nth-of-type(14) {
+    left: 69%;
+    animation-delay: -7s;
+    animation-duration: 15s;
+}
+
+.snowflake:nth-of-type(15) {
+    left: 74%;
+    animation-delay: -2s;
+    animation-duration: 11s;
+}
+
+.snowflake:nth-of-type(16) {
+    left: 79%;
+    animation-delay: -9s;
+    animation-duration: 14s;
+}
+
+.snowflake:nth-of-type(17) {
+    left: 84%;
+    animation-delay: -5s;
+    animation-duration: 12s;
+}
+
+.snowflake:nth-of-type(18) {
+    left: 89%;
+    animation-delay: -11s;
+    animation-duration: 16s;
+}
+
+.snowflake:nth-of-type(19) {
+    left: 94%;
+    animation-delay: -4s;
+    animation-duration: 13s;
+}
+
+.snowflake:nth-of-type(20) {
+    left: 97%;
+    animation-delay: -8s;
+    animation-duration: 15s;
+}
+
+/* VARIERENDE STØRRELSER */
+
+.snowflake:nth-of-type(3n) {
+    font-size: 14px;
+    opacity: 0.55;
+}
+
+.snowflake:nth-of-type(4n) {
+    font-size: 28px;
+    opacity: 0.85;
+}
+
+.snowflake:nth-of-type(5n) {
+    font-size: 18px;
+    opacity: 0.65;
+}
+
+/* MOBILTILPASNING */
+
+@media screen and (max-width: 600px) {
+
+    .text-paragraph {
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+
+    .photo-row {
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+
+    .photo {
+        max-width: 46%;
+    }
+
+    .snowflake {
+        font-size: 18px;
+    }
+}
+
+/* REDUSERT BEVEGELSE */
+
+@media (prefers-reduced-motion: reduce) {
+    .snowflake {
+        display: none;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="snow-wrapper">
+
+<table
+    class="main-table"
+    align="center"
+    role="presentation"
+    cellspacing="0"
+    cellpadding="0"
+    border="0">
+
+<tbody>
+
+<!-- TOPPBILDE -->
+
+<tr>
+<td>
+
+<img
+src="https://secure-res.craft.do/v2/UnUrDFdcRZzUG2hAH8Y5udZDpxEd4gxcL6VgMPAnxPRt9Tzed5WNs5xp7q8Ch2YriirJCunWeDM64QYPPTpwBRZvWPurEDd1BZSsADA7Cb3NBVTo4v5vJdWwLXM8Mt7vPiNwSrxTzyBhY94nc7YyXmjnBFEvPtJHBSM5GHNu8mmujqq4Z2zKKjqfk96CKkc4r8bwmXhyeL2bhfk9ge5JeV3HE3qagWFxntWWr2ZNLxfeD9Ac5SKfqJXADLz2mbKasp8GJuc2x1R9Eisi1NPh32RG2ZYFKNpzLmD5FM3JNDnj4YVcK5/AnimatedImage.jpg"
+alt="Julemotiv"
+class="banner">
+
+</td>
+</tr>
+
+<!-- HOVEDTEKST -->
+
+<tr>
+<td class="text-container">
+
+<!-- MUSIKK -->
+
+<div class="music-container">
+
+<audio controls loop preload="none">
+
+<source
+src="https://secure-res.craft.do/v2/3UyhMMDS4cAaYkkyymz4K87gq1qvvTLcbY1SCAw5FVjQvM5A724gxozYMekF4X9tbXbX5oDK7PMZtCWQWdR1hJk1TLeUypLSkUTktQkBUeSjMXJn3RvA26i4z5DCqAf8ciksFpbbx7MUQkKH41PzZxEBdnhKK8z8oXb7XRwGFUxjQ6sZNxoQrTJaa1UPCycvEJ9BJvqTtC4qHcY1YoMP9WiP8cJzvvUB3QVJkKPy5M9TWRK7XZWkjg33aWtcMr2nfS9ZX271qUCuLPEYG3ma8zhuHzTrFgc2xfq4Pn1HMrkueH5i4zpJZXiHsfLe65SvQWbpd68KnQWQR3ynJaK7g2M2EXp6Xg7YkVzgBbhtyZ4hXYJdKPtb/Franz%20Xaver%20Gruber%201787-1863%20-%20Stille%20Nacht%201818.mp3"
+type="audio/mpeg">
+
+</audio>
+
+<span class="music-label">
+← Musikk
+</span>
+
+</div>
+
+<!-- JULEHILSEN -->
+
+<p class="text-paragraph">
+Kjære Randi!
+</p>
+
+<p class="text-paragraph">
+Dette smekre treet satte jeg særlig pris på!
+Usedvanlig velskapt og velegnet til min lille
+juletrekrok mellom de gamle gardinene!
+</p>
+
+<!-- FØRSTE BILDEREKKE -->
+
+<div class="photo-row">
+
+<img
+src="https://secure-res.craft.do/v2/GLFWDUXBPLH7D2MviFgBNKuy5LCXYh8dXknTfBdbDnMFyAjvk6HQDTjnDHWYeQJbs5iHTFPeN4W3S3nvQaKTV2DTGkZpUtbPKcyhiNwr1yvrzPC9gbGFuX4JaP8jrG5LsYc8KbaM8ALiwgbfLpoNyvvnX4rGGW4pWJ4ZTHtQtGUQVdG71fQgC5fVn1fcA9mRv8cx7Y3uuzciJejp54XHvspofnWZCo29gFirTf6zUR9PWGGVLZCVBf6dGtuc6ymLhLQo9n4BocLeCRDcJwsJUQ62YEBJaYCFBRqA5kxpe7UW8NLFwe/Image.jpg"
+alt="Juletreet"
+width="200"
+class="photo">
+
+<img
+src="https://secure-res.craft.do/v2/GLFWDUXBPLH7D2MviFgBNKuy5LCXYh8dXknTfBdbDnMFyAjvk6HQDTjnDHWYeQJbs5iHTFPeN4W3S3nvQaKTV2DTGkZpUtbPKcyhiNwr1yvrzPC9gbGFuX4JaP8jrG5LsYc8KbaM8ALiwgbfLpoNyvvnWkNeSRQg2Raz8TcW2FdeXXNXiRbbkcyeg4uP3HKzNjMB8MStD6MvaxLHar6WvNbfSYUPW3jiPS7AGZTFVoGScgdVRxaAecXaYwvVamaFXvDJWPRKww8wxzaGBz1FLegsBU5kM3UnQGtXQAr75Vk6wMTGGZ/Image.jpg"
+alt="Vipps"
+width="150"
+class="photo">
+
+</div>
+
+<p class="text-paragraph">
+For en vidunderlig juletradisjon med disse
+utsøkte trærne fra deg!
+</p>
+
+<p class="text-paragraph">
+Og det var særlig vanskelig å lever det i år!
+Jeg hadde overnattet hos min mor i Grimstad
+og så hatt en 12 timers arbeidsdag i Mandal
+fengsel før jeg kom sent hjem, klarte å ikke
+falle i den dype grøfta og kunne smile bredt
+da jeg oppdaget treet mot veggen 😊
+</p>
+
+<!-- ANDRE BILDEREKKE -->
+
+<div class="photo-row">
+
+<img
+src="https://secure-res.craft.do/v2/GLFWDUXBPLH7D2MviFgBNKuy5LCXYh8dXknTfBdbDnMFyAjvk6HQDTjnDHWYeQJbs5iHTFPeN4W3S3nvQaKTV2DTGkZpUtbPKcyhiNwr1yvrzPC9gbGFuX4JaP8jrG5LsYc8KbaM8ALiwgbfLpoNyvvnWVonFaVKf79GDh6EJefAmn42fsWVCE9A2kWPEt1jDTiQ2vhUB2EinQjC1PatUMxrsk5UKiTfoVgr6hNytXsU5hzDm7hVMw6WbvRE1sMAkMWsL7UJnNDKUtSeyYKNUtXWxLued9eGVeYkqm65opC2dhXqoQ/Image.jpg"
+alt="Inngang"
+width="267"
+class="photo">
+
+<img
+src="https://secure-res.craft.do/v2/GLFWDUXBPLH7D2MviFgBNKuy5LCXYh8dXknTfBdbDnMFyAjvk6HQDTjnDHWYeQJbs5iHTFPeN4W3S3nvQaKTV2DTGkZpUtbPKcyhiNwr1yvrzPC9gbGFuX4JaP8jrG5LsYc8KbaM8ALiwgbfLpoNyvvnX8hpwFfeQLQZdvSNsu65fpMFKfFua3jVCfNGWTRCyeBpW7Vq6uLHXuCcwygj3WubmepNcGttX9o6tkFNNS4Urd7ynPuCi1pCvU5Qexi9VvAYzzGGFJHmFsNZmDuf8GTYsxByrtBX1Ynk2YX7WrhnB2rRm4/Image.jpg"
+alt="Juletreet"
+width="267"
+class="photo">
+
+</div>
+
+<p class="text-paragraph">
+En ekstra takk for bryderiet med å forsere
+området med veiarbeid og med balansekunsten
+som må ha blitt utvist ved porten!
+</p>
+
+<p class="text-paragraph">
+De allerbeste julefredsønsker fra
+</p>
+
+<!-- SIGNATUR -->
+
+<div class="photo-row">
+
+<img
+src="https://secure-res.craft.do/v2/ZnUd28Jmbnrg9CNojFHrbTHA2DRq9xSuEPB14WYHtXG5uvBEwMsJUj3JCXqqyrd8UUjEpq5Ys6dd87nDnY9zeyFtaXMmuGmdpJzn4JsCWLi7nyAarRKsme8QhfLn8Lwou62FeerHGTBrLBd3q2jeiuaJtUamW4gsYRonZ73KahGQ8sXGGmpJ61NeDX2mWPXjyBer8cAuVFeeHA9jMNXVNqpdaKWE43X5iL2mhd8Nxx9osV25vjw6KvntNeS2fZzPQrMKP4dVBUeWnm4TnfFWTRqFoQMMbw4R2Ss8CkcYrfnauUYE3N/Image.jpg"
+alt="Einar"
+width="80"
+height="80">
+
+</div>
+
+<!-- TIDLIGERE E-POST -->
+
+<p class="text-paragraph">
+Den 15.12.2026 13:45:39 skrev
+"Lauvdals Blomster"
+&lt;blomster@lauvdal.com&gt;:
+</p>
+
+<blockquote>
+
+<p>
+Vipps 1250 til 806566<br>
+God jul beste Einar 🥰🥰🥰
+</p>
+
+<p>
+Randi
+</p>
+
+<p>
+5. des. 2026 kl. 12:01 skrev
+Randi Lauvdal Blomster
+&lt;blomster@lauvdal.com&gt;:
+</p>
+
+<blockquote>
+Jeg sender et tre til deg i dag,
+hva er din adresse igjen?
+</blockquote>
+
+</blockquote>
+
+</td>
+</tr>
+
+<!-- BUNNBILDE -->
+
+<tr>
+<td>
+
+<img
+src="https://secure-res.craft.do/v2/UnUrDFdcRZzUG2hAH8Y5udZDpxEd4gxcL6VgMPAnxPRtRqc1f7Wd3yvBaT7degRrymLkLoptfAqX2dZxx3vATqncCZfVJ4cb5o9ohraNvEWVGjNd8yHKNtBDNJSDee42XoCNx4rNsm87uTb47LpzHEr5KHo3rkbnUcUuvhyUDvbk21SFmnfyDNfq9mcaNpzmwKw8nW1n3ZhEqhQVdz1iZghoZhY1XCh9Gpy4zuPRBdSCQdsbWNcpAfQSPtBfriRSMUjZYu9MmrXgLUWkwRK31qrTxCnSy6kv8p3zyHDFiRUyZTeoit/bottom.jpg"
+alt="Julemotiv nederst"
+class="banner">
+
+</td>
+</tr>
+
+</tbody>
+</table>
+
+<!-- SNØKRYSTALLER -->
+
+<div class="snowflake" aria-hidden="true">❅</div>
+<div class="snowflake" aria-hidden="true">❆</div>
+<div class="snowflake" aria-hidden="true">❄</div>
+<div class="snowflake" aria-hidden="true">❅</div>
+<div class="snowflake" aria-hidden="true">❆</div>
+<div class="snowflake" aria-hidden="true">❄</div>
+<div class="snowflake" aria-hidden="true">❅</div>
+<div class="snowflake" aria-hidden="true">❆</div>
+<div class="snowflake" aria-hidden="true">❄</div>
+<div class="snowflake" aria-hidden="true">❅</div>
+<div class="snowflake" aria-hidden="true">❆</div>
+<div class="snowflake" aria-hidden="true">❄</div>
+<div class="snowflake" aria-hidden="true">❅</div>
+<div class="snowflake" aria-hidden="true">❆</div>
+<div class="snowflake" aria-hidden="true">❄</div>
+<div class="snowflake" aria-hidden="true">❅</div>
+<div class="snowflake" aria-hidden="true">❆</div>
+<div class="snowflake" aria-hidden="true">❄</div>
+<div class="snowflake" aria-hidden="true">❅</div>
+<div class="snowflake" aria-hidden="true">❆</div>
+
+</div>
+
+</body>
+</html>
