@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="no">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Godt 2027!</title>
+  <!-- Open Graph / Rich link -->
+  <meta property="og:title" content="Godt 2027!">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://secure-res.craft.do/v2/XErKHn74kFXSR7ZdF3EujYKLj18rRafTkQS3JwPArxELm4W5ebbSZ2nv7QZAqh62tZir7jtkB6TsLJRd4NHmBjosriG11FbkVHhyPrhBmCANgFomvPZ1QbLa1Xi8uVGFiBxnskvDV6CyLtspHaBnvVcosvAjjSz7h8RGhiedtz7r3ErimbF4qNNtTpYCRV5LMqepiYoJVUgQwLbQLs9R6S5skf5jNxKmgh66cXZtYQ5jmPUkVcx9WLrHBBYTUxuHSdNPFNRxoMmtC2tto7FnetayP27p1whrBm8J6XmYHiAXuZeGTn/AnimatedImage.gif">
+  <meta property="og:description" content="Godt 2027!">
+  <!-- Favicon (bruk bunn.png) -->
+  <link rel="icon" type="image/png" href="https://secure-res.craft.do/v2/XErKHn74kFXSR7ZdF3EujYKLj18rRafTkQS3JwPArxELm4W5ebbSZ2nv7QZAqh62tZir7jtkB6TsLJRd4NHmBjosriG11FbkVHhyPrhBmCANgFomvPZ1QbLa1Xi8uVGFiBxnskvDV6CyLtspHaBnvVcosvAjjSz7h8RGhiedtz7r3ErimbF4qNNtTpYCRV5LMqepiYoJVUgQwLbQLs9R6S5skf5jNxKmgh66cXZtYQ5jmPUkVcx9WLrHBBYTUxuHSdNPFNRxoMmtC2tto7FnetayP27p1whrBm8J6XmYHiAXuZeGTn/AnimatedImage.gif">
+<style>
+
+/* GRUNNINNSTILLINGER */
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+    background-color: #22549D;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family:
+        "Academy Engraved LET",
+        Palatino,
+        Georgia,
+        serif;
+    color: #FDE25C;
+}
+
+/* HOVEDINNHOLD */
+
+.snow-wrapper {
+    width: 100%;
+    position: relative;
+}
+
+.main-table {
+    width: 100%;
+    border: 2px solid #000000;
+    border-collapse: collapse;
+    background-color: #536B83;
+}
+
+.main-table td {
+    padding: 0;
+}
+
+.banner {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.text-container {
+    padding: 15px 0 !important;
+    text-align: left;
+    background-color: #22549D;
+}
+
+.text-paragraph {
+    margin: 0 20px 18px;
+    padding: 0;
+    font-size: clamp(15px, 14px + 0.4vw, 20px);
+    line-height: 1.5;
+}
+
+.photo {
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+    margin: 5px 8px 5px 0;
+    vertical-align: top;
+}
+
+.photo-row {
+    margin: 0 20px 18px;
+}
+
+.music-container {
+    margin: 0 20px 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.music-container audio {
+    width: 180px;
+    max-width: 65%;
+}
+
+.music-label {
+    font-family: Palatino, Georgia, serif;
+    font-size: 12px;
+    color: #FBE6B6;
+}
+
+blockquote {
+    margin: 15px 20px;
+    padding-left: 15px;
+    border-left: 2px solid #6B5B48;
+}
+
+/* SNØKRYSTALLER */
+
+.snowflake {
+    position: fixed;
+    top: -40px;
+    color: white;
+    opacity: 0.75;
+    font-size: 22px;
+    pointer-events: none;
+    z-index: 9999;
+
+    animation-name: snowfall;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-duration: 12s;
+}
+
+/* FALLENDE SNØ */
+
+@keyframes snowfall {
+
+    0% {
+        transform:
+            translate3d(0, -30px, 0)
+            rotate(0deg);
+    }
+
+    25% {
+        transform:
+            translate3d(15px, 25vh, 0)
+            rotate(90deg);
+    }
+
+    50% {
+        transform:
+            translate3d(-10px, 55vh, 0)
+            rotate(180deg);
+    }
+
+    75% {
+        transform:
+            translate3d(20px, 85vh, 0)
+            rotate(270deg);
+    }
+
+    100% {
+        transform:
+            translate3d(0, 115vh, 0)
+            rotate(360deg);
+    }
+}
+
+/* FORDELING AV SNØKRYSTALLER */
+
+.snowflake:nth-of-type(1) {
+    left: 3%;
+    animation-delay: -2s;
+    animation-duration: 11s;
+}
+
+.snowflake:nth-of-type(2) {
+    left: 9%;
+    animation-delay: -7s;
+    animation-duration: 15s;
+}
+
+.snowflake:nth-of-type(3) {
+    left: 14%;
+    animation-delay: -4s;
+    animation-duration: 10s;
+}
+
+.snowflake:nth-of-type(4) {
+    left: 19%;
+    animation-delay: -9s;
+    animation-duration: 14s;
+}
+
+.snowflake:nth-of-type(5) {
+    left: 24%;
+    animation-delay: -3s;
+    animation-duration: 12s;
+}
+
+.snowflake:nth-of-type(6) {
+    left: 29%;
+    animation-delay: -11s;
+    animation-duration: 16s;
+}
+
+.snowflake:nth-of-type(7) {
+    left: 34%;
+    animation-delay: -6s;
+    animation-duration: 13s;
+}
+
+.snowflake:nth-of-type(8) {
+    left: 39%;
+    animation-delay: -1s;
+    animation-duration: 11s;
+}
+
+.snowflake:nth-of-type(9) {
+    left: 44%;
+    animation-delay: -8s;
+    animation-duration: 15s;
+}
+
+.snowflake:nth-of-type(10) {
+    left: 49%;
+    animation-delay: -5s;
+    animation-duration: 12s;
+}
+
+.snowflake:nth-of-type(11) {
+    left: 54%;
+    animation-delay: -10s;
+    animation-duration: 14s;
+}
+
+.snowflake:nth-of-type(12) {
+    left: 59%;
+    animation-delay: -3s;
+    animation-duration: 16s;
+}
+
+.snowflake:nth-of-type(13) {
+    left: 64%;
+    animation-delay: -12s;
+    animation-duration: 13s;
+}
+
+.snowflake:nth-of-type(14) {
+    left: 69%;
+    animation-delay: -7s;
+    animation-duration: 15s;
+}
+
+.snowflake:nth-of-type(15) {
+    left: 74%;
+    animation-delay: -2s;
+    animation-duration: 11s;
+}
+
+.snowflake:nth-of-type(16) {
+    left: 79%;
+    animation-delay: -9s;
+    animation-duration: 14s;
+}
+
+.snowflake:nth-of-type(17) {
+    left: 84%;
+    animation-delay: -5s;
+    animation-duration: 12s;
+}
+
+.snowflake:nth-of-type(18) {
+    left: 89%;
+    animation-delay: -11s;
+    animation-duration: 16s;
+}
+
+.snowflake:nth-of-type(19) {
+    left: 94%;
+    animation-delay: -4s;
+    animation-duration: 13s;
+}
+
+.snowflake:nth-of-type(20) {
+    left: 97%;
+    animation-delay: -8s;
+    animation-duration: 15s;
+}
+
+/* VARIERENDE STØRRELSER */
+
+.snowflake:nth-of-type(3n) {
+    font-size: 14px;
+    opacity: 0.55;
+}
+
+.snowflake:nth-of-type(4n) {
+    font-size: 28px;
+    opacity: 0.85;
+}
+
+.snowflake:nth-of-type(5n) {
+    font-size: 18px;
+    opacity: 0.65;
+}
+
+/* MOBILTILPASNING */
+
+@media screen and (max-width: 600px) {
+
+    .text-paragraph {
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+
+    .photo-row {
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+
+    .photo {
+        max-width: 46%;
+    }
+
+    .snowflake {
+        font-size: 18px;
+    }
+}
+
+/* REDUSERT BEVEGELSE */
+
+@media (prefers-reduced-motion: reduce) {
+    .snowflake {
+        display: none;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="snow-wrapper">
+
+<table
+    class="main-table"
+    align="center"
+    role="presentation"
+    cellspacing="0"
+    cellpadding="0"
+    border="0">
+
+<tbody>
+
+<!-- TOPPBILDE -->
+
+<tr>
+<td>
+
+<img
+src="https://secure-res.craft.do/v2/XErKHn74kFXSR7ZdF3EujYKLj18rRafTkQS3JwPArxELm4W5ebbSZ2nv7QZAqh62tZir7jtkB6TsLJRd4NHmBjosriG11FbkVHhyPrhBmCANgFomvPZ1QbLa1Xi8uVGFiBxnskvDV6CyLtspHaBnvVcosVs2HinNZRstTCFc8DXiA7CCwBcbthYBSikpxcp1yt8SPNbzmePuackp5CFJskd648fq8MqoR1Jpi1WLHKvGDhhhWazG1szvACk5sPbWiNPujmFqYVCkKXPVZdZvW4joL7FqXiVtbjWAEwnYyuoU5XtfxH/AnimatedImage.jpg"
+alt="Nyttårsboks"
+class="banner">
+
+</td>
+</tr>
+
+<!-- HOVEDTEKST -->
+
+<tr>
+<td class="text-container">
+
+<!-- MUSIKK -->
+
+<div class="music-container">
+
+<audio controls loop preload="none">
+
+<source
+src="https://secure-res.craft.do/v2/XErKHn74kFXSR7ZdF3EujYKLj18rRafTkQS3JwPArxELm4W5ebbSZ2nv7QZAqh62tZir7jtkB6TsLJRd4NHmBjosriG11FbkVHhyPrhBmCANgFomvPZ1QbLa1Xi8uVGFiBxnskvDV6CyLtspHaBnvVcotAwrSDKiGA6WZ85T93i3VyBiTA3wxvE1YB8jb669zJT2eHcWoheBogfaCGVhdEGkJD9Tr6CDvbmduQeRVSQS8vxq1J47tzmxGau5YyTvzstSmZRQxQdyjY7zbdEwAbJvwMvLZrV2YHk2mgaNgWKEX7837S/auld-lang-syne.mp3"
+type="audio/mpeg">
+
+</audio>
+
+<span class="music-label">
+← Musikk
+</span>
+
+</div>
+
+<!-- HILSEN -->
+                    <p class="text-paragraph" style="margin: 10px 20px 0 20px; font-family: 'Palatino-Roman', Palatino, 'Palatino Linotype', Georgia, 'Times New Roman', serif; color: #FDE25C; font-size: calc(16px + 0.7vw);">
+                        Godt nytt&aring;r!
+                    </p>
+<!-- SIGNATUR -->
+
+<div class="photo-row">
+
+<img
+src="https://secure-res.craft.do/v2/ZnUd28Jmbnrg9CNojFHrbTHA2DRq9xSuEPB14WYHtXG7EF234ZztVt3BuU9pmQHBLKDfexaSYGMP7bccBfPcq1UPfFrestJrJ9yBsJZr8m99A9W21uSmMF3zgjALyc39otpv3yCfNHXNjExw1GyPaXGcJSNhnZvJbpcGnS3YNawwCEqgANS7vyd9eSU9hwnYJB1Yub7HHutPsiaZ3LgMZuyFBY3824dNeygH7Q8J6Wwq4zm2LrFuwAAqYDNZppkHTYw6Ywjd3mjVKi2Y7G6mkoHaSPmeaJmLUThbStqVuxpLpzpbf9/AnimatedImage.jpg"
+alt="Einar"
+width="80"
+height="80">
+
+</div>
+
+
+</td>
+</tr>
+<!-- BUNNBILDE -->
+<tr>
+<td align="center">
+<img
+src="https://secure-res.craft.do/v2/XErKHn74kFXSR7ZdF3EujYKLj18rRafTkQS3JwPArxELm4W5ebbSZ2nv7QZAqh62tZir7jtkB6TsLJRd4NHmBjosriG11FbkVHhyPrhBmCANgFomvPZ1QbLa1Xi8uVGFiBxnskvDV6CyLtspHaBnvVcoswgHcJaeRLTXbJjZYWg28sgLNaoQHuAXTcasUDBvse89ZbmrfHFmUnGAucGZd5MtJrLKpjR4AGf5z3F97XDjeHC2oxQBjmqsJW22tR2xukWxQZhTVgLx5tERWYggnz6LkWNQrYCf83rEGiHGCZnPNjxQxY/AnimatedImage.gif" width="100%" max-width="100%" style="width:100%;max-width:100%;"
+alt="Fjellkamp"
+class="banner">
+</td>
+</tr>
+<tr><td><br></td></tr>
+<tr>
+<td align="center">
+<img
+src="https://secure-res.craft.do/v2/XErKHn74kFXSR7ZdF3EujYKLj18rRafTkQS3JwPArxELm4W5ebbSZ2nv7QZAqh62tZir7jtkB6TsLJRd4NHmBjosriG11FbkVHhyPrhBmCANgFomvPZ1QbLa1Xi8uVGFiBxnskvDV6CyLtspHaBnvVcosvAjjSz7h8RGhiedtz7r3ErimbF4qNNtTpYCRV5LMqepiYoJVUgQwLbQLs9R6S5skf5jNxKmgh66cXZtYQ5jmPUkVcx9WLrHBBYTUxuHSdNPFNRxoMmtC2tto7FnetayP27p1whrBm8J6XmYHiAXuZeGTn/AnimatedImage.gif" width="100%" max-width="300px" style="width:100%;max-width:300px;"
+alt="Fjellkamp"
+class="banner">
+
+</td>
+</tr>
+</tbody>
+</table>
+
+<!-- SNØKRYSTALLER -->
+
+<div class="snowflake" aria-hidden="true">❅</div>
+<div class="snowflake" aria-hidden="true">❆</div>
+<div class="snowflake" aria-hidden="true">❄</div>
+<div class="snowflake" aria-hidden="true">❅</div>
+<div class="snowflake" aria-hidden="true">❆</div>
+<div class="snowflake" aria-hidden="true">❄</div>
+<div class="snowflake" aria-hidden="true">❅</div>
+<div class="snowflake" aria-hidden="true">❆</div>
+<div class="snowflake" aria-hidden="true">❄</div>
+<div class="snowflake" aria-hidden="true">❅</div>
+<div class="snowflake" aria-hidden="true">❆</div>
+<div class="snowflake" aria-hidden="true">❄</div>
+<div class="snowflake" aria-hidden="true">❅</div>
+<div class="snowflake" aria-hidden="true">❆</div>
+<div class="snowflake" aria-hidden="true">❄</div>
+<div class="snowflake" aria-hidden="true">❅</div>
+<div class="snowflake" aria-hidden="true">❆</div>
+<div class="snowflake" aria-hidden="true">❄</div>
+<div class="snowflake" aria-hidden="true">❅</div>
+<div class="snowflake" aria-hidden="true">❆</div>
+
+</div>
+
+</body>
+</html>
